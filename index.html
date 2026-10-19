@@ -58,13 +58,12 @@ h1 em{font-style:italic;font-weight:500;color:var(--terra)}
 .trust span{display:inline-flex;align-items:center;gap:8px}
 .trust span:before{content:"";width:18px;height:18px;border-radius:50%;background:var(--green-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232b5b4f' stroke-width='3.2'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/11px no-repeat}
 
-.collage{position:relative;height:560px}
+.collage{position:relative;width:100%;max-width:568px;margin:0 auto;aspect-ratio:568/660}
 .collage .c{position:absolute;border-radius:26px;overflow:hidden;box-shadow:var(--sh);border:6px solid #fff;background:#fff}
 .collage .c img{width:100%;height:100%;object-fit:cover}
-.collage .c1{inset:0 90px 70px 40px;z-index:2}
-.collage .c1 img{object-position:50% 80%}
-.collage .c2{width:210px;height:250px;right:0;top:36px;transform:rotate(5deg);z-index:3}
-.collage .c3{width:230px;height:200px;left:0;bottom:0;transform:rotate(-5deg);z-index:3}
+.collage .c1{left:10.5%;top:0;width:56%;aspect-ratio:1208/1816;z-index:2}
+.collage .c2{width:37%;height:38%;right:0;top:5.5%;transform:rotate(5deg);z-index:3}
+.collage .c3{width:40.5%;height:30.3%;left:0;bottom:0;transform:rotate(-5deg);z-index:3}
 .float{position:absolute;z-index:4;background:#fff;border-radius:18px;box-shadow:var(--sh);padding:14px 18px;display:flex;align-items:center;gap:12px}
 .float b{font:700 30px/1 var(--serif);color:var(--terra)}
 .float small{display:block;font-size:13px;line-height:1.3;color:var(--muted);font-weight:500}
@@ -202,7 +201,6 @@ footer nav a:hover{color:#fff}
 
 @media (max-width:980px){
   .hero .wrap,.kit,.review{grid-template-columns:1fr}
-  .collage{height:440px;max-width:560px;margin:0 auto;width:100%}
   .cards3,.steps{grid-template-columns:1fr}
   .steps{gap:34px}
   .vgrid{grid-template-columns:repeat(2,1fr)}
@@ -218,10 +216,6 @@ footer nav a:hover{color:#fff}
   h1{font-size:36px}
   .lead{font-size:17px}
   .hero{padding:40px 0 60px}
-  .collage{height:360px}
-  .collage .c1{inset:0 40px 60px 20px}
-  .collage .c2{width:130px;height:160px}
-  .collage .c3{width:150px;height:130px}
   .f1{right:10px;bottom:8px}
   .vgrid{grid-template-columns:1fr}
   .feat{grid-template-columns:1fr}
@@ -304,7 +298,7 @@ html.lock,html.lock body{overflow:hidden}
     <li><a href="#kit">Kit</a></li>
     <li><a href="#video">Video</a></li>
     <li><a href="#idee">300 idee</a></li>
-    <li><a class="cta-mini" href="kit-bonus-principianti.pdf?v=7" download>Scarica il Kit</a></li>
+    <li><a class="cta-mini" href="kit-bonus-principianti.pdf?v=8" download>Scarica il Kit</a></li>
   </ul>
 </div></nav>
 
@@ -314,14 +308,14 @@ html.lock,html.lock body{overflow:hidden}
     <h1>Borse all'uncinetto, <em>senza errori</em>.</h1>
     <p class="lead">Qui trovi tutto quello che accompagna il libro: il kit da stampare, i video dei punti base e 300 idee per la tua prossima borsa.</p>
     <div class="btns">
-      <a class="btn btn-terra" href="kit-bonus-principianti.pdf?v=7" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Scarica il Kit gratis</a>
+      <a class="btn btn-terra" href="kit-bonus-principianti.pdf?v=8" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Scarica il Kit gratis</a>
       <a class="btn btn-white" href="#video"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Guarda i video</a>
     </div>
     <div class="trust"><span>Gratis</span><span>Nessuna registrazione</span><span>Pensato per principianti</span></div>
   </div>
   <div class="collage rv">
     <svg class="yarn" viewBox="0 0 200 200" fill="none" stroke="#b65339" stroke-width="2"><circle cx="100" cy="100" r="60"/><path d="M45 80c30 10 80 10 110 0M45 120c30-10 80-10 110 0M100 40c-20 40-20 80 0 120M70 48c10 35 10 70 0 105M130 48c-10 35-10 70 0 105"/><path d="M160 100c30 0 40 40 20 60"/></svg>
-    <div class="c c1"><img src="hero.jpg?v=7" alt="Le borse all'uncinetto del libro"></div>
+    <div class="c c1"><img src="hero-borse.jpg?v=16" alt="Tote a Righe, Hobo a Mezzaluna, Maxi Granny Tote, Borsa con Manici ad Anello, Bauletto con Zip e Tote Strutturata"></div>
     <div class="c c2"><img src="project-06-zainetto.jpg" alt="Zainetto con Patta"></div>
     <div class="c c3"><img src="project-02-coste.jpg" alt="Secchiello a Coste"></div>
     <div class="float f1"><b>8</b><small>progetti del libro<br>da cui partire</small></div>
@@ -374,7 +368,7 @@ html.lock,html.lock body{overflow:hidden}
         <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L2 18a2 2 0 001.7 3h16.6a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/></svg><span><b>Guida agli errori</b><small>soluzioni in una pagina</small></span></div>
         <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span><b>Cartellini «Fatto a mano»</b><small>da ritagliare e regalare</small></span></div>
       </div>
-      <a class="btn btn-green" href="kit-bonus-principianti.pdf?v=7" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Scarica il Kit (PDF)</a>
+      <a class="btn btn-green" href="kit-bonus-principianti.pdf?v=8" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Scarica il Kit (PDF)</a>
       <p class="note">Consiglio: stampa al 100% (dimensione reale). Per i cartellini usa un cartoncino.</p>
     </div>
   </div>
@@ -427,7 +421,7 @@ html.lock,html.lock body{overflow:hidden}
     <div>
       <span class="eyebrow">Una piccola richiesta</span>
       <h2>Ti è stato <em>utile</em>?</h2>
-      <p>Se il libro e i bonus ti hanno aiutata a finire la tua borsa, lascia una recensione onesta su Amazon: aiuta altre principianti a scegliere e aiuta noi a migliorare le prossime edizioni.</p>
+      <p>Se il libro e i bonus ti hanno aiutata a finire la tua borsa, ci farebbe piacere conoscere la tua opinione sincera: ci aiuta a migliorare le prossime edizioni.</p>
       <a class="btn btn-terra" href="#top">Torna all'inizio</a>
     </div>
     <div>
